@@ -1,0 +1,33 @@
+[gd_scene format=3 uid="uid://dho8sxue5vfq1"]
+
+[ext_resource type="Script" uid="uid://b6fl2qlivp7bb" path="res://Movement.gd" id="1_wbfu4"]
+
+[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_wbfu4"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_0wy4u"]
+
+[sub_resource type="Texture2DRD" id="Texture2DRD_w2mv2"]
+
+[node name="Scene" type="Node2D" unique_id=2094850160]
+
+[node name="PlayerBody" type="CharacterBody2D" parent="." unique_id=1266093072]
+script = ExtResource("1_wbfu4")
+
+[node name="Sprite2D" type="Sprite2D" parent="PlayerBody" unique_id=210838894]
+position = Vector2(-3.8146973e-06, 0)
+scale = Vector2(0.28320315, 0.29296878)
+texture = SubResource("NoiseTexture2D_wbfu4")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="PlayerBody" unique_id=2041549680]
+shape = SubResource("RectangleShape2D_0wy4u")
+
+[node name="Camera2D" type="Camera2D" parent="PlayerBody" unique_id=1095435602]
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=18783067]
+z_index = -5
+offset_left = -968.0
+offset_top = -958.0
+offset_right = 1098.0
+offset_bottom = 1108.0
+texture = SubResource("Texture2DRD_w2mv2")
+stretch_mode = 1
